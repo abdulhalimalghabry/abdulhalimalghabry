@@ -27,9 +27,10 @@ I build complete products, from the first screen to the store release, and keep 
 
 ## 🛠️ Tech stack
 
-**Mobile:** Flutter, Dart, Riverpod, GoRouter, Android
-**Web:** React, React, TypeScript, Tailwind CSS, PWA
-**Backend:** Supabase (Postgres, RLS, Edge Functions, Realtime), Firebase, Node.js, Deno, PostgreSQL
+**Languages:** Dart, Kotlin, JavaScript, TypeScript, HTML5, CSS3, SQL, Python
+**Mobile:** Flutter, Riverpod, GoRouter, Android (Kotlin, Jetpack Compose, Media3, Retrofit)
+**Web:** HTML5, CSS3, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS, Flutter Web, WordPress, PWA
+**Backend:** Supabase (Postgres, RLS, Edge Functions, Realtime), Firebase, Node.js, Express, Deno, Prisma, PostgreSQL
 **Real-time:** LiveKit / WebRTC, Supabase Realtime
 **Practices:** Clean Architecture, design systems, automated testing, RTL / Arabic-first UI
 **Integrations:** online payments, maps & geolocation, push notifications, social sign-in, AI APIs, any REST/GraphQL API
