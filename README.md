@@ -22,6 +22,7 @@ I build complete products, from the first screen to the store release, and keep 
 
 | Repo | Description | Stack |
 |---|---|---|
+| [abshir](https://github.com/abdulhalimalghabry/abshir) | Four-app food-delivery platform (customer, restaurant, rider, admin) in one Flutter monorepo: Clean Architecture, design system with WCAG checks, CI. | Flutter · Dart · Riverpod · GoRouter · Firebase |
 | [Nurul-Islam-Center](https://github.com/abdulhalimalghabry/Nurul-Islam-Center) | Management platform for an Islamic center: online student registration, admissions workflow, class assignment and admin dashboard. | React · TypeScript · Firebase · Tailwind |
 | [mymoney](https://github.com/abdulhalimalghabry/mymoney) | Personal finance manager: accounts, income, expenses, budgets, savings, investments, debts, reports and export. | React · TypeScript · Firebase · Recharts |
 
