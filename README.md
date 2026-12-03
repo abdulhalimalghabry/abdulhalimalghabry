@@ -21,15 +21,14 @@ I build complete products, from the first screen to the store release, and keep 
 
 | Repo | Description | Stack |
 |---|---|---|
-| [alqasimiasport](https://github.com/abdulhalimalghabry/alqasimiasport) | Bilingual (AR/EN) sports-facility booking platform for university students: anti-double-booking, QR check-in, admin analytics. | Next.js 14 · TypeScript · Prisma · PostgreSQL · NextAuth |
 | [Nurul-Islam-Center](https://github.com/abdulhalimalghabry/Nurul-Islam-Center) | Management platform for an Islamic center: online student registration, admissions workflow, class assignment and admin dashboard. | React · TypeScript · Firebase · Tailwind |
 | [mymoney](https://github.com/abdulhalimalghabry/mymoney) | Personal finance manager: accounts, income, expenses, budgets, savings, investments, debts, reports and export. | React · TypeScript · Firebase · Recharts |
 
 ## 🛠️ Tech stack
 
 **Mobile:** Flutter, Dart, Riverpod, GoRouter, Android
-**Web:** React, Next.js, TypeScript, Tailwind CSS, PWA
-**Backend:** Supabase (Postgres, RLS, Edge Functions, Realtime), Firebase, Node.js, Deno, Prisma, PostgreSQL
+**Web:** React, React, TypeScript, Tailwind CSS, PWA
+**Backend:** Supabase (Postgres, RLS, Edge Functions, Realtime), Firebase, Node.js, Deno, PostgreSQL
 **Real-time:** LiveKit / WebRTC, Supabase Realtime
 **Practices:** Clean Architecture, design systems, automated testing, RTL / Arabic-first UI
 **AI:** Claude Code in my daily workflow; AI features inside products
@@ -37,7 +36,7 @@ I build complete products, from the first screen to the store release, and keep 
 ## 💡 What I bring
 
 - **End-to-end ownership:** requirements, UI/UX, architecture, backend, release and maintenance.
-- **Arabic-first expertise:** native Arabic and a Sharia degree, so I understand EdTech and Islamic products from the inside.
+- **Arabic-first expertise:** native Arabic and Sharia studies, so I understand EdTech and Islamic products from the inside.
 - **Speed without shortcuts:** AI-assisted development, with tests and clean code before every release.
 
 📩 Open to **remote** full-time, part-time and contract roles. Reach me on [LinkedIn](https://www.linkedin.com/in/abdulhaliim-ibrahim-oko-851bbb386/) or by [email](mailto:abdulhalimalghabry@gmail.com).
