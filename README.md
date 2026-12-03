@@ -4,7 +4,7 @@
 
 I build complete products, from the first screen to the store release, and keep them running after launch. My apps serve **1,000+ Play Store users** and **120+ students** of an online academy, and one of them is a **paid SaaS**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulhaliim-ibrahim-851bbb386/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulhaliim-ibrahim-oko-851bbb386/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:abdulhalimalghabry@gmail.com)
 
 ---
@@ -40,4 +40,4 @@ I build complete products, from the first screen to the store release, and keep 
 - **Arabic-first expertise:** native Arabic and a Sharia degree, so I understand EdTech and Islamic products from the inside.
 - **Speed without shortcuts:** AI-assisted development, with tests and clean code before every release.
 
-📩 Open to **remote** full-time, part-time and contract roles. Reach me on [LinkedIn](https://www.linkedin.com/in/abdulhaliim-ibrahim-851bbb386/) or by [email](mailto:abdulhalimalghabry@gmail.com).
+📩 Open to **remote** full-time, part-time and contract roles. Reach me on [LinkedIn](https://www.linkedin.com/in/abdulhaliim-ibrahim-oko-851bbb386/) or by [email](mailto:abdulhalimalghabry@gmail.com).
