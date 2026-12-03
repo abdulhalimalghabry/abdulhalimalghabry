@@ -4,6 +4,7 @@
 
 I build complete products, from the first screen to the store release, and keep them running after launch. My apps serve **1,000+ Play Store users** and **120+ students** of an online academy, and one of them is a **paid SaaS**.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0D5C3F?logo=googlechrome&logoColor=white)](https://abdulhalimalghabry.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulhaliim-ibrahim-oko-851bbb386/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?logo=gmail&logoColor=white)](mailto:abdulhalimalghabry@gmail.com)
 
@@ -31,12 +32,12 @@ I build complete products, from the first screen to the store release, and keep 
 **Backend:** Supabase (Postgres, RLS, Edge Functions, Realtime), Firebase, Node.js, Deno, PostgreSQL
 **Real-time:** LiveKit / WebRTC, Supabase Realtime
 **Practices:** Clean Architecture, design systems, automated testing, RTL / Arabic-first UI
-**AI:** Claude Code in my daily workflow; AI features inside products
+**Integrations:** online payments, maps & geolocation, push notifications, social sign-in, AI APIs, any REST/GraphQL API
 
 ## 💡 What I bring
 
 - **End-to-end ownership:** requirements, UI/UX, architecture, backend, release and maintenance.
 - **Arabic-first expertise:** native Arabic and Sharia studies, so I understand EdTech and Islamic products from the inside.
-- **Speed without shortcuts:** AI-assisted development, with tests and clean code before every release.
+- **Quality before every release:** automated tests, clean code and safe database migrations.
 
 📩 Open to **remote** full-time, part-time and contract roles. Reach me on [LinkedIn](https://www.linkedin.com/in/abdulhaliim-ibrahim-oko-851bbb386/) or by [email](mailto:abdulhalimalghabry@gmail.com).
